@@ -32,6 +32,7 @@ from ..storage import CustomCommand, UserStorage  # noqa: E402
 from ..sysinfo import detect_distro  # noqa: E402
 from .catalog_sidebar import CatalogSidebar  # noqa: E402
 from .dialogs import BugReportDialog, GlossaryDialog, SupportDialog  # noqa: E402
+from .suite_dialog import PinguinAppsDialog, add_escaped_about_links  # noqa: E402
 from .terminal_tab import THEMES, TerminalTab  # noqa: E402
 
 APP_CSS = """
@@ -183,6 +184,7 @@ class PinguinTerminalWindow(Adw.ApplicationWindow):
         self._helper_toggle.connect("toggled", self._on_toggle_helper)
         header.pack_end(self._build_main_menu_button())
         header.pack_end(self._build_bug_button())
+        header.pack_end(self._build_suite_button())
         header.pack_end(self._build_language_button())
         header.pack_end(self._build_theme_button())
 
@@ -434,9 +436,19 @@ class PinguinTerminalWindow(Adw.ApplicationWindow):
         btn.connect("clicked", lambda _b: self.open_bug_report())
         return btn
 
+    def _build_suite_button(self) -> Gtk.Button:
+        btn = Gtk.Button(
+            icon_name="view-app-grid-symbolic",
+            tooltip_text=t("suite.menu"),
+        )
+        btn.add_css_class("flat")
+        btn.connect("clicked", lambda _b: self.open_suite())
+        return btn
+
     def _build_main_menu_button(self) -> Gtk.MenuButton:
         menu = Gio.Menu()
         menu.append(t("menu.glossary"), "app.glossary")
+        menu.append(t("suite.menu"), "app.suite")
         menu.append(t("menu.report_bug"), "app.report-bug")
         support_sec = Gio.Menu()
         support_sec.append(t("menu.support"), "app.support")
@@ -454,6 +466,9 @@ class PinguinTerminalWindow(Adw.ApplicationWindow):
 
     def open_support(self) -> None:
         SupportDialog(self).present(self)
+
+    def open_suite(self) -> None:
+        PinguinAppsDialog(self).present(self)
 
     def rebuild_ui(self) -> None:
         """Rebuild UI chrome in place on language switch while preserving open terminal tabs."""
@@ -509,6 +524,10 @@ class PinguinTerminalApp(Adw.Application):
         support_action = Gio.SimpleAction.new("support", None)
         support_action.connect("activate", lambda _a, _p: self._window.open_support() if self._window else None)
         self.add_action(support_action)
+
+        suite_action = Gio.SimpleAction.new("suite", None)
+        suite_action.connect("activate", lambda _a, _p: self._window.open_suite() if self._window else None)
+        self.add_action(suite_action)
 
         lang_action = Gio.SimpleAction.new_stateful(
             "set-language",
@@ -572,15 +591,6 @@ class PinguinTerminalApp(Adw.Application):
             issue_url=ISSUES_URL,
         )
         dlg.add_link(t("about.donate_link"), DONATE_URL)
-        for name, key, url in (
-            ("PinguinInstaller", "about.suite_installer", "https://github.com/DoctorxCH/PinguinInstaller"),
-            ("PinguinManager", "about.suite_manager", "https://github.com/DoctorxCH/PinguinManager"),
-            ("PinguinTerminal", "about.suite_terminal", "https://github.com/DoctorxCH/PinguinTerminal"),
-            ("PinguinPhone", "about.suite_phone", "https://github.com/DoctorxCH/PinguinPhone"),
-            ("PinguinShot", "about.suite_shot", "https://github.com/DoctorxCH/PinguinShot"),
-        ):
-            if name != APP_NAME:
-                dlg.add_link(t(key), url)
-        dlg.add_link(t("about.suite_all"), "https://github.com/DoctorxCH?tab=repositories")
+        add_escaped_about_links(dlg)
         if self._window is not None:
             dlg.present(self._window)
