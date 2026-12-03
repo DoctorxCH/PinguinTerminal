@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.doctorxch.PinguinTerminal</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>PinguinTerminal</name>
+  <summary>Beginner-friendly Linux terminal with autocomplete, explanations, and 1-click commands</summary>
+  <summary xml:lang="de">Einsteigerfreundliches Linux-Terminal mit Autocomplete, Erklärungen und 1-Klick-Befehlen</summary>
+
+  <description>
+    <p>
+      PinguinTerminal is a real, GTK4 + Libadwaita + VTE Linux terminal designed specifically
+      for beginners and everyday productivity. It combines a full interactive shell with a
+      searchable command collection, plain-language explanations, smart autocomplete, and
+      safety warnings against accidental destructive commands.
+    </p>
+    <ul>
+      <li>Full multi-tab VTE terminal supporting your native shell, colors, and interactive tools</li>
+      <li>Searchable bilingual command collection with beginner explanations and 1-click execution</li>
+      <li>Smart Guided Command Bar with live autocomplete (commands, flags, shell history, and local paths)</li>
+      <li>Live command explainer showing what a command and its flags do before you press Enter</li>
+      <li>Safety analyzer warning you before running risky or destructive commands</li>
+      <li>Distro-aware commands for Fedora, Ubuntu/Debian, Arch Linux, and openSUSE, plus custom snippets</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.doctorxch.PinguinTerminal.desktop</launchable>
+
+  <url type="homepage">https://github.com/DoctorxCH/PinguinTerminal</url>
+  <url type="bugtracker">https://github.com/DoctorxCH/PinguinTerminal/issues</url>
+  <url type="contact">https://github.com/DoctorxCH/PinguinTerminal/issues/new</url>
+  <url type="donation">https://buymeacoffee.com/doctorxch</url>
+
+  <developer id="io.github.doctorxch">
+    <name>Martin Kurka (DoctorxCH)</name>
+  </developer>
+
+  <categories>
+    <category>System</category>
+    <category>TerminalEmulator</category>
+    <category>Utility</category>
+  </categories>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="0.1.0" date="2026-12-03">
+      <description>
+        <p>Initial release with multi-tab VTE terminal, smart autocomplete bar, live command explainer, safety guard, and 1-click bilingual command collection.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,25 @@
+app-id: io.github.doctorxch.PinguinTerminal
+runtime: org.gnome.Platform
+runtime-version: "48"
+sdk: org.gnome.Sdk
+command: pinguin-terminal
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=home
+  - --talk-name=org.freedesktop.Flatpak
+
+modules:
+  - name: pinguin-terminal
+    buildsystem: simple
+    build-commands:
+      - pip3 install --no-build-isolation --no-deps --prefix=${FLATPAK_DEST} .
+      - install -Dm644 data/io.github.doctorxch.PinguinTerminal.desktop ${FLATPAK_DEST}/share/applications/io.github.doctorxch.PinguinTerminal.desktop
+      - install -Dm644 data/io.github.doctorxch.PinguinTerminal.metainfo.xml ${FLATPAK_DEST}/share/metainfo/io.github.doctorxch.PinguinTerminal.metainfo.xml
+      - install -Dm644 data/icons/hicolor/scalable/apps/io.github.doctorxch.PinguinTerminal.svg ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/io.github.doctorxch.PinguinTerminal.svg
+    sources:
+      - type: dir
+        path: ../..

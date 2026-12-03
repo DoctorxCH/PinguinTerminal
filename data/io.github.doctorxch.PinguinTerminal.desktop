@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=PinguinTerminal
+GenericName=Beginner-Friendly Terminal
+GenericName[de]=Einsteigerfreundliches Terminal
+Comment=Beginner-friendly Linux terminal with autocomplete, live explanations, and 1-click commands
+Comment[de]=Einsteigerfreundliches Linux-Terminal mit Autocomplete, Live-Erklärungen und 1-Klick-Befehlen
+Exec=pinguin-terminal %F
+Icon=io.github.doctorxch.PinguinTerminal
+Terminal=false
+Type=Application
+Categories=System;TerminalEmulator;
+Keywords=terminal;shell;bash;dummies;beginner;autocomplete;commands;
+StartupNotify=true
+StartupWMClass=io.github.doctorxch.PinguinTerminal

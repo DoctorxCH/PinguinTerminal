@@ -1,0 +1,12 @@
+name: Feature Request
+description: Suggest a new feature or command for the beginner collection
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature Description
+      description: Describe the improvement, command explanation, or helper feature you would like to see.
+    validations:
+      required: true

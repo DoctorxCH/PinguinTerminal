@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2ec27e"/>
+      <stop offset="100%" stop-color="#1c71d8"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded App Tile -->
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#bg)"/>
+  <!-- Subtle Terminal Window Top Bar Dots -->
+  <circle cx="28" cy="24" r="3" fill="#ff7b63" opacity="0.9"/>
+  <circle cx="38" cy="24" r="3" fill="#f8e45c" opacity="0.9"/>
+  <circle cx="48" cy="24" r="3" fill="#57e389" opacity="0.9"/>
+  <!-- Penguin Body -->
+  <ellipse cx="64" cy="71" rx="30" ry="35" fill="#161922"/>
+  <circle cx="64" cy="44" r="21" fill="#161922"/>
+  <!-- Belly -->
+  <ellipse cx="64" cy="76" rx="19" ry="24" fill="#f6f5f4"/>
+  <!-- Eyes -->
+  <circle cx="55.5" cy="41" r="4.6" fill="#ffffff"/>
+  <circle cx="72.5" cy="41" r="4.6" fill="#ffffff"/>
+  <circle cx="56.5" cy="41.5" r="2.2" fill="#161922"/>
+  <circle cx="71.5" cy="41.5" r="2.2" fill="#161922"/>
+  <!-- Beak -->
+  <polygon points="57,48 71,48 64,55.5" fill="#ff7800"/>
+  <!-- Feet -->
+  <ellipse cx="52" cy="103" rx="8.5" ry="4.5" fill="#ff7800"/>
+  <ellipse cx="76" cy="103" rx="8.5" ry="4.5" fill="#ff7800"/>
+  <!-- Terminal Prompt Badge -->
+  <circle cx="96" cy="96" r="20" fill="url(#badge)" stroke="#ffffff" stroke-width="3"/>
+  <path d="M86 90l7 5.5-7 5.5M96 102h9" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
