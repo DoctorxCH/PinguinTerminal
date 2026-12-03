@@ -1,28 +1,23 @@
 {
   "_language_name": "English",
   "_flag": "🇬🇧",
-
   "app.title": "PinguinTerminal",
   "app.subtitle": "Terminal for Dummies",
-
   "header.new_tab": "New Tab (Ctrl+Shift+T)",
   "header.toggle_sidebar": "Toggle Command Collection Sidebar",
   "header.toggle_helper": "Toggle Guided Input & Autocomplete Bar",
   "header.glossary": "Linux Cheat Sheet & Shortcuts",
   "header.theme": "Choose Color Theme",
-
   "menu.language": "Select Language",
   "menu.glossary": "Cheat Sheet & Basics",
   "menu.report_bug": "Report Bug / Contact",
   "menu.support": "Support Project",
   "menu.about": "About PinguinTerminal",
   "menu.themes": "Terminal Color Theme",
-
   "theme.penguin_dark": "Penguin Dark (Default)",
   "theme.penguin_light": "Penguin Light",
   "theme.high_contrast": "High Contrast",
   "theme.retro_amber": "Retro Amber",
-
   "toolbar.cwd_tooltip": "Current folder – click to change directory",
   "toolbar.pick_folder": "Open Folder in Terminal",
   "toolbar.copy": "Copy",
@@ -34,18 +29,15 @@
   "toolbar.search": "Search in terminal",
   "toolbar.zoom_out": "Decrease font size",
   "toolbar.zoom_in": "Increase font size",
-
   "search.placeholder": "Search terminal scrollback...",
   "search.prev": "Previous match",
   "search.next": "Next match",
-
   "helper.placeholder": "Type a command (e.g. 'ls', 'disk', 'ip') – Tab to autocomplete, Enter to run...",
   "helper.run_btn": "Run",
   "helper.run_tooltip": "Run command in active terminal (Enter)",
   "helper.complete_btn": "Tab",
   "helper.complete_tooltip": "Accept top autocomplete suggestion (Tab)",
   "helper.banner_title": "What does this command do?",
-
   "ac.badge_collection": "Collection",
   "ac.badge_command": "Command",
   "ac.badge_flag": "Option",
@@ -55,14 +47,12 @@
   "ac.from_history": "From your recent shell history",
   "ac.folder_item": "Directory in current working folder",
   "ac.file_item": "File in current working folder",
-
   "explain.empty_hint": "Tip: Type a command or keyword below to see a plain-language explanation before pressing Enter.",
   "explain.sudo_prefix": "sudo → Runs the command with administrator privileges (will ask for your password).",
   "explain.sudo_only": "sudo: Administrator prefix — follow it with the command you want to run.",
   "explain.generic_cmd": "Command '{cmd}': Executes '{cmd}' inside the current folder.",
   "explain.pipe_hint": "| (Pipe) → Sends output from the left command directly into the right command.",
   "explain.and_hint": "&& → Runs the next command only if the previous one succeeded.",
-
   "safety.safe": "Safe",
   "safety.sudo": "Needs password (sudo)",
   "safety.caution": "Caution",
@@ -88,7 +78,6 @@
   "safety.confirm_body": "{reason}\n\nAre you sure you want to run this command?\n\n{cmd}",
   "safety.confirm_cancel": "Cancel (Safe)",
   "safety.confirm_run": "Run Anyway",
-
   "sidebar.title": "Command Collection",
   "sidebar.subtitle": "Explained & 1-click ready",
   "sidebar.search_placeholder": "Search (e.g. disk, wifi, update)...",
@@ -100,7 +89,6 @@
   "sidebar.fav_tooltip": "Toggle favorite",
   "sidebar.delete_custom_tooltip": "Delete custom command",
   "sidebar.distro_badge": "Detected system: {distro}",
-
   "cat.all": "All",
   "cat.favorites": "★ Favorites",
   "cat.files": "Files",
@@ -110,12 +98,10 @@
   "cat.packages": "Packages",
   "cat.git": "Git & Dev",
   "cat.custom": "Custom",
-
   "param.title": "Fill in Parameter",
   "param.subtitle": "Enter a value below to run this command with 1 click:",
   "param.cancel": "Cancel",
   "param.run": "Run Now",
-
   "custom.title": "Create Custom 1-Click Command",
   "custom.name": "Title (e.g. Backup My Projects)",
   "custom.command": "Terminal Command",
@@ -124,7 +110,6 @@
   "custom.cancel": "Cancel",
   "custom.error_empty": "Please enter at least a title and a command.",
   "custom.saved_toast": "Custom command '{title}' saved.",
-
   "glossary.title": "Linux Terminal Cheat Sheet for Beginners",
   "glossary.intro": "Essential symbols and keyboard shortcuts at a glance:",
   "glossary.symbols_title": "Common Symbols & Paths",
@@ -140,13 +125,11 @@
   "glossary.key_tab": "Tab key → Autocompletes commands and file names.",
   "glossary.key_up": "Up / Down Arrows → Browse your previously entered commands.",
   "glossary.key_q": "Q key → Quits viewers like 'top', 'less', 'man', or 'git log'.",
-
   "toast.copied": "Copied to clipboard",
   "toast.executed": "Command sent: {cmd}",
   "toast.stopped": "Interrupt signal (Ctrl+C) sent",
   "toast.cwd_changed": "Changed directory: {path}",
   "toast.tab_exited": "Shell exited — open a new tab with '+'.",
-
   "bug.title": "Report Bug / Contact",
   "bug.subtitle": "Found an issue or want new beginner commands added? Send a report via GitHub Issues.",
   "bug.category": "Category",
@@ -162,12 +145,16 @@
   "bug.copy": "Copy Report",
   "bug.copied_toast": "Bug report copied to clipboard.",
   "bug.empty_error": "Please enter at least a title or description.",
-
   "support.title": "Support PinguinTerminal",
   "support.body": "PinguinTerminal is free and open source. If it made the Linux terminal less intimidating for you, consider buying me a virtual coffee!",
   "support.qr_caption": "Scan QR code or open link in your browser",
   "support.open_btn": "Open Buy Me a Coffee",
-
   "about.comments": "Beginner-friendly Linux terminal with autocomplete, live explanations, and a 1-click command collection.",
-  "about.donate_link": "Support Project (Buy Me a Coffee)"
+  "about.donate_link": "Support Project (Buy Me a Coffee)",
+  "about.suite_installer": "🐧 PinguinInstaller – Drag & Drop App Installer",
+  "about.suite_manager": "🐧 PinguinManager – System Monitor & Cleaner",
+  "about.suite_terminal": "🐧 PinguinTerminal – Beginner Terminal & Commands",
+  "about.suite_phone": "🐧 PinguinPhone – Android Mirror & USB Files",
+  "about.suite_shot": "🐧 PinguinShot – Screenshots, Editor & Shortcuts",
+  "about.suite_all": "🐧 All Pinguin Apps by DoctorxCH on GitHub"
 }

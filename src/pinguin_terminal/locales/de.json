@@ -1,28 +1,23 @@
 {
   "_language_name": "Deutsch",
   "_flag": "🇩🇪",
-
   "app.title": "PinguinTerminal",
   "app.subtitle": "Terminal für Dummies",
-
   "header.new_tab": "Neuer Tab (Strg+Umschalt+T)",
   "header.toggle_sidebar": "Befehlssammlung ein-/ausblenden",
   "header.toggle_helper": "Eingabe-Helfer & Autocomplete ein-/ausblenden",
   "header.glossary": "Linux-Spickzettel & Tastenkürzel",
   "header.theme": "Farbschema wählen",
-
   "menu.language": "Sprache wählen",
   "menu.glossary": "Spickzettel & Grundlagen",
   "menu.report_bug": "Fehler melden / Kontakt",
   "menu.support": "Projekt unterstützen",
   "menu.about": "Über PinguinTerminal",
   "menu.themes": "Terminal-Farbschema",
-
   "theme.penguin_dark": "Pinguin Dunkel (Standard)",
   "theme.penguin_light": "Pinguin Hell",
   "theme.high_contrast": "Hoher Kontrast",
   "theme.retro_amber": "Retro Bernstein",
-
   "toolbar.cwd_tooltip": "Aktueller Ordner – Klicken zum Wechseln",
   "toolbar.pick_folder": "Ordner im Terminal öffnen",
   "toolbar.copy": "Kopieren",
@@ -34,18 +29,15 @@
   "toolbar.search": "Im Terminal suchen",
   "toolbar.zoom_out": "Schrift verkleinern",
   "toolbar.zoom_in": "Schrift vergrößern",
-
   "search.placeholder": "Im Terminal-Verlauf suchen...",
   "search.prev": "Vorheriger Treffer",
   "search.next": "Nächster Treffer",
-
   "helper.placeholder": "Befehl tippen (z. B. 'ls', 'speicher', 'ip') – Tab für Autocomplete, Enter zum Ausführen...",
   "helper.run_btn": "Ausführen",
   "helper.run_tooltip": "Befehl im aktiven Terminal ausführen (Enter)",
   "helper.complete_btn": "Tab",
   "helper.complete_tooltip": "Ersten Autocomplete-Vorschlag übernehmen (Tab)",
   "helper.banner_title": "Was macht dieser Befehl?",
-
   "ac.badge_collection": "Sammlung",
   "ac.badge_command": "Befehl",
   "ac.badge_flag": "Option",
@@ -55,14 +47,12 @@
   "ac.from_history": "Aus deinem bisherigen Terminal-Verlauf",
   "ac.folder_item": "Ordner im aktuellen Verzeichnis",
   "ac.file_item": "Datei im aktuellen Verzeichnis",
-
   "explain.empty_hint": "Tipp: Gib unten einen Befehl oder ein Stichwort ein – du siehst sofort eine verständliche Erklärung, bevor du Enter drückst.",
   "explain.sudo_prefix": "sudo → Führt den Befehl mit Administrator-Rechten aus (fragt nach deinem Passwort).",
   "explain.sudo_only": "sudo: Administrator-Präfix – schreibe dahinter den gewünschten Befehl.",
   "explain.generic_cmd": "Befehl '{cmd}': Führt das Programm '{cmd}' im aktuellen Ordner aus.",
   "explain.pipe_hint": "| (Pipe) → Leitet die Ausgabe des linken Befehls direkt an den rechten Befehl weiter.",
   "explain.and_hint": "&& → Führt den nächsten Befehl nur aus, wenn der vorherige erfolgreich war.",
-
   "safety.safe": "Sicher",
   "safety.sudo": "Braucht Passwort (sudo)",
   "safety.caution": "Vorsicht",
@@ -88,7 +78,6 @@
   "safety.confirm_body": "{reason}\n\nMöchtest du diesen Befehl wirklich ausführen?\n\n{cmd}",
   "safety.confirm_cancel": "Abbrechen (Sicher)",
   "safety.confirm_run": "Trotzdem ausführen",
-
   "sidebar.title": "Befehlssammlung",
   "sidebar.subtitle": "Erklärt & mit 1 Klick ausführbar",
   "sidebar.search_placeholder": "Suchen (z. B. speicher, wlan, update)...",
@@ -100,7 +89,6 @@
   "sidebar.fav_tooltip": "Als Favorit markieren",
   "sidebar.delete_custom_tooltip": "Eigenen Befehl löschen",
   "sidebar.distro_badge": "Erkanntes System: {distro}",
-
   "cat.all": "Alle",
   "cat.favorites": "★ Favoriten",
   "cat.files": "Dateien",
@@ -110,12 +98,10 @@
   "cat.packages": "Pakete",
   "cat.git": "Git & Dev",
   "cat.custom": "Eigene",
-
   "param.title": "Eingabe ergänzen",
   "param.subtitle": "Fülle den Platzhalter aus, um den Befehl mit 1 Klick auszuführen:",
   "param.cancel": "Abbrechen",
   "param.run": "Jetzt ausführen",
-
   "custom.title": "Eigenen 1-Klick-Befehl anlegen",
   "custom.name": "Titel (z. B. Mein Server-Backup)",
   "custom.command": "Terminal-Befehl",
@@ -124,7 +110,6 @@
   "custom.cancel": "Abbrechen",
   "custom.error_empty": "Bitte gib mindestens einen Titel und einen Befehl ein.",
   "custom.saved_toast": "Eigener Befehl '{title}' gespeichert.",
-
   "glossary.title": "Linux-Terminal Spickzettel für Einsteiger",
   "glossary.intro": "Die wichtigsten Symbole und Tastenkürzel auf einen Blick:",
   "glossary.symbols_title": "Wichtige Zeichen & Pfade",
@@ -140,13 +125,11 @@
   "glossary.key_tab": "Tab-Taste → Vervollständigt Befehle und Dateinamen automatisch.",
   "glossary.key_up": "Pfeil Hoch / Runter → Blättert durch deine zuletzt genutzten Befehle.",
   "glossary.key_q": "Taste Q → Beendet Ansichten wie 'top', 'less', 'man' oder 'git log'.",
-
   "toast.copied": "In Zwischenablage kopiert",
   "toast.executed": "Befehl gesendet: {cmd}",
   "toast.stopped": "Abbruch-Signal (Strg+C) gesendet",
   "toast.cwd_changed": "Ordner gewechselt: {path}",
   "toast.tab_exited": "Shell beendet – neuer Prompt kann per '+ Tab' geöffnet werden.",
-
   "bug.title": "Fehler melden / Kontakt",
   "bug.subtitle": "Du hast ein Problem gefunden oder wünschst dir neue Einsteiger-Befehle? Sende uns eine Nachricht über GitHub Issues.",
   "bug.category": "Kategorie",
@@ -162,12 +145,16 @@
   "bug.copy": "Bericht kopieren",
   "bug.copied_toast": "Fehlerbericht in die Zwischenablage kopiert.",
   "bug.empty_error": "Bitte gib zumindest eine Überschrift oder Beschreibung ein.",
-
   "support.title": "PinguinTerminal unterstützen",
   "support.body": "PinguinTerminal ist kostenlos und Open Source. Wenn dir dieses Tool den Einstieg ins Linux-Terminal erleichtert hat, freue ich mich über einen virtuellen Kaffee!",
   "support.qr_caption": "QR-Code scannen oder Link im Browser öffnen",
   "support.open_btn": "Buy Me a Coffee öffnen",
-
   "about.comments": "Einsteigerfreundliches Linux-Terminal mit Autocomplete, Live-Erklärungen und 1-Klick-Befehlssammlung.",
-  "about.donate_link": "Projekt unterstützen (Buy Me a Coffee)"
+  "about.donate_link": "Projekt unterstützen (Buy Me a Coffee)",
+  "about.suite_installer": "🐧 PinguinInstaller – Drag-&-Drop App-Installer",
+  "about.suite_manager": "🐧 PinguinManager – Systemmonitor & Bereinigung",
+  "about.suite_terminal": "🐧 PinguinTerminal – Einsteiger-Terminal & Befehle",
+  "about.suite_phone": "🐧 PinguinPhone – Android-Bildschirm & USB-Dateien",
+  "about.suite_shot": "🐧 PinguinShot – Screenshots, Editor & Tastenkürzel",
+  "about.suite_all": "🐧 Alle Pinguin-Apps von DoctorxCH auf GitHub"
 }
